@@ -1,0 +1,29 @@
+{
+  "date_utc": "2026-11-27T14:33:16+00:00",
+  "vast": {
+    "container_label": "C.62869226",
+    "container_id": "62869226",
+    "public_ip": "192.54.244.15"
+  },
+  "gpu": "NVIDIA RTX A6000, 49140 MiB, 580.178.04, 94.02.5C.00.07, 4, 16, 300.00 W, 2100 MHz, 8001 MHz",
+  "cpu": "CPU(s): 14\nModel name: AMD Ryzen Threadripper PRO 5975WX 32-Cores\nThread(s) per core: 1\nCore(s) per socket: 14\nSocket(s): 1",
+  "cpu_visible_to_container": 14,
+  "cpu_affinity": 14,
+  "ram": "total        used        free      shared  buff/cache   available\nMem:              54           3          39           0          13          51",
+  "disk": "overlay         100G   23G   78G  23% /",
+  "os": "Linux-6.8.0-147-generic-x86_64-with-glibc2.39",
+  "python": "3.12.16",
+  "torch": "2.14.1+cu130",
+  "torch_cuda": "13.0",
+  "cudnn": 92400,
+  "transformers": "5.18.0",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA RTX A6000",
+  "gpu_mem_gib": 47.4,
+  "sm_count": 84,
+  "capability": "8.6",
+  "bf16_supported": true,
+  "effective_bandwidth_GBps": 682.6,
+  "pcie_h2d_GBps": 26.64,
+  "other_gpu_processes": "2983695, 774 MiB"
+}

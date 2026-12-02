@@ -1,0 +1,27 @@
+{
+  "ctx": "ctx_en",
+  "ctx_len": 54,
+  "torch_threads": 16,
+  "models": {
+    "Qwen3-8B": {
+      "layers": 36,
+      "wall_ms": 38.0,
+      "launches_per_fwd": 2038,
+      "gpu_busy_ms": 12.06,
+      "gpu_busy_ratio": 0.317,
+      "gpu_util": 22.6,
+      "sm_mhz": 2891,
+      "us_per_launch_wall": 18.6
+    },
+    "Qwen3-0.6B": {
+      "layers": 28,
+      "wall_ms": 36.99,
+      "launches_per_fwd": 1590,
+      "gpu_busy_ms": 2.92,
+      "gpu_busy_ratio": 0.079,
+      "gpu_util": 8.9,
+      "sm_mhz": 2830,
+      "us_per_launch_wall": 23.3
+    }
+  }
+}

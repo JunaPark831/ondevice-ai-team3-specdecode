@@ -1,0 +1,29 @@
+{
+  "date_utc": "2026-11-27T13:59:18+00:00",
+  "vast": {
+    "container_label": "C.62864178",
+    "container_id": "62864178",
+    "public_ip": "174.0.242.177"
+  },
+  "gpu": "NVIDIA A100-SXM4-40GB, 39936 MiB, 615.71.09, 92.00.01.27.01, 3, 16, 300.00 W, 1410 MHz, 1215 MHz",
+  "cpu": "CPU(s): 32\nModel name: Intel(R) Xeon(R) CPU E5-2640 v3 @ 2.60GHz\nThread(s) per core: 2\nCore(s) per socket: 8\nSocket(s): 2\nCPU(s) scaling MHz: 41%",
+  "cpu_visible_to_container": 32,
+  "cpu_affinity": 32,
+  "ram": "total        used        free      shared  buff/cache   available\nMem:             125           5          48           0          72         119",
+  "disk": "overlay         100G   23G   78G  23% /",
+  "os": "Linux-7.0.0-38-generic-x86_64-with-glibc2.39",
+  "python": "3.12.16",
+  "torch": "2.14.1+cu130",
+  "torch_cuda": "13.0",
+  "cudnn": 92400,
+  "transformers": "5.18.0",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA A100-SXM4-40GB",
+  "gpu_mem_gib": 38.55,
+  "sm_count": 108,
+  "capability": "8.0",
+  "bf16_supported": true,
+  "effective_bandwidth_GBps": 1382.4,
+  "pcie_h2d_GBps": 5.45,
+  "other_gpu_processes": "1900, 928 MiB"
+}

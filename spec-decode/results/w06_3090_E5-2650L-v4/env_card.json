@@ -1,0 +1,29 @@
+{
+  "date_utc": "2026-12-01T16:14:09+00:00",
+  "vast": {
+    "container_label": "C.63534724",
+    "container_id": "63534724",
+    "public_ip": "82.183.60.169"
+  },
+  "gpu": "NVIDIA GeForce RTX 3090, 24576 MiB, 580.178.04, 94.02.26.08.1C, 3, 16, 350.00 W, 2100 MHz, 9751 MHz",
+  "cpu": "CPU(s): 56\nModel name: Intel(R) Xeon(R) CPU E5-2650L v4 @ 1.70GHz\nThread(s) per core: 2\nCore(s) per socket: 14\nSocket(s): 2\nCPU(s) scaling MHz: 71%",
+  "cpu_visible_to_container": 56,
+  "cpu_affinity": 56,
+  "ram": "total        used        free      shared  buff/cache   available\nMem:             125          18          26           0          82         107",
+  "disk": "overlay         100G   23G   78G  23% /",
+  "os": "Linux-5.15.0-198-generic-x86_64-with-glibc2.39",
+  "python": "3.12.16",
+  "torch": "2.14.1+cu130",
+  "torch_cuda": "13.0",
+  "cudnn": 92400,
+  "transformers": "5.18.0",
+  "cuda_available": true,
+  "gpu_name": "NVIDIA GeForce RTX 3090",
+  "gpu_mem_gib": 23.56,
+  "sm_count": 82,
+  "capability": "8.6",
+  "bf16_supported": true,
+  "effective_bandwidth_GBps": 833.2,
+  "pcie_h2d_GBps": 10.8,
+  "other_gpu_processes": "3096958, 768 MiB"
+}

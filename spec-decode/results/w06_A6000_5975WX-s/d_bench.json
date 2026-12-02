@@ -1,0 +1,29 @@
+{
+  "d_us": 4.62,
+  "method": "bf16 [1,4096] add_ 5000회 연속 실행 시간 ÷ 5000, 20회 median, 워밍업 1000회",
+  "variants": {
+    "add_bf16_1x4096 (주 값)": {
+      "median_us": 4.62,
+      "min_us": 4.53,
+      "max_us": 5.37
+    },
+    "add_fp32_1": {
+      "median_us": 4.52,
+      "min_us": 4.48,
+      "max_us": 4.63
+    },
+    "add_bf16_1x65536": {
+      "median_us": 4.69,
+      "min_us": 4.63,
+      "max_us": 4.74
+    },
+    "matmul_bf16_1x64x64": {
+      "median_us": 9.44,
+      "min_us": 8.48,
+      "max_us": 10.25
+    }
+  },
+  "torch_threads": 14,
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA RTX A6000"
+}
